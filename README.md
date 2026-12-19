@@ -1,6 +1,6 @@
 # EpiSPY - Epidemic Prediction AI System
 
-EpiSPY is an agentic AI system for epidemic prediction and risk assessment using anonymous patient data and LLM reasoning. It combines epidemiological modeling (SEIR), machine learning, and large language models to provide real-time epidemic monitoring and outbreak predictions.
+EpiSPY is an agentic AI system for epidemic prediction and risk assessment using anonymous patient data and LLM reasoning. It combines epidemiological modeling (SEIR), machine learning, and large language models to explore epidemic monitoring and outbreak prediction workflows.
 
 ## Features
 
@@ -262,3 +262,17 @@ For issues and questions:
 ---
 
 **Note**: This is a production-ready system. Ensure you configure all security settings before deploying to production.
+
+## Engineering review
+
+| Implementation area | Code or documentation |
+| --- | --- |
+| Agents, API, data and models | [`src`](src) |
+| Web interface | [`frontend`](frontend) |
+| Automated scenarios | [`tests`](tests) |
+| Integration runbook | [`BUILD_AND_INTEGRATION_GUIDE.md`](BUILD_AND_INTEGRATION_GUIDE.md) |
+| Service composition | [`docker-compose.yml`](docker-compose.yml) |
+
+Use synthetic or explicitly authorized data. Review model assumptions and reproducibility; this prototype does not establish clinical effectiveness or health-system certification.
+
+For code review, open a scoped [issue](https://github.com/JSR2406/EPISPY-DEMO-/issues) or [pull request](https://github.com/JSR2406/EPISPY-DEMO-/pulls) with a reproducible case and the relevant verification result.
