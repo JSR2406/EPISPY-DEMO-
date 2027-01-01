@@ -1,0 +1,2015 @@
+{
+  "baseline": {
+    "schema_version": 1,
+    "data_state": "synthetic",
+    "source_kind": "fictional_preset",
+    "source": "EpiSPY classroom scenario (fictional)",
+    "observed_at": null,
+    "simulated_observed_at": null,
+    "calibrated": false,
+    "clinical_advice": false,
+    "operational_use_allowed": false,
+    "forecast": null,
+    "risk": null,
+    "recommendations": [],
+    "scenario": "baseline",
+    "days": 90,
+    "assumptions": {
+      "population": 1000,
+      "initial": {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      "beta": 0.32,
+      "sigma": 0.2,
+      "gamma": 0.1,
+      "time_step_days": 1,
+      "description": "Fixed hypothetical rates, closed uniform-mixing population"
+    },
+    "trajectory": [
+      {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      {
+        "day": 1,
+        "susceptible": 983.424,
+        "exposed": 9.576,
+        "infectious": 6.5,
+        "recovered": 0.5
+      },
+      {
+        "day": 2,
+        "susceptible": 981.378478,
+        "exposed": 9.706322,
+        "infectious": 7.7652,
+        "recovered": 1.15
+      },
+      {
+        "day": 3,
+        "susceptible": 978.939886,
+        "exposed": 10.20365,
+        "infectious": 8.929944,
+        "recovered": 1.92652
+      },
+      {
+        "day": 4,
+        "susceptible": 976.142485,
+        "exposed": 10.960321,
+        "infectious": 10.07768,
+        "recovered": 2.819514
+      },
+      {
+        "day": 5,
+        "susceptible": 972.994564,
+        "exposed": 11.916177,
+        "infectious": 11.261976,
+        "recovered": 3.827282
+      },
+      {
+        "day": 6,
+        "susceptible": 969.488055,
+        "exposed": 13.039451,
+        "infectious": 12.519014,
+        "recovered": 4.95348
+      },
+      {
+        "day": 7,
+        "susceptible": 965.604204,
+        "exposed": 14.315412,
+        "infectious": 13.875003,
+        "recovered": 6.205381
+      },
+      {
+        "day": 8,
+        "susceptible": 961.316921,
+        "exposed": 15.739613,
+        "infectious": 15.350585,
+        "recovered": 7.592882
+      },
+      {
+        "day": 9,
+        "susceptible": 956.594752,
+        "exposed": 17.313859,
+        "infectious": 16.963449,
+        "recovered": 9.12794
+      },
+      {
+        "day": 10,
+        "susceptible": 951.402065,
+        "exposed": 19.043774,
+        "infectious": 18.729876,
+        "recovered": 10.824285
+      },
+      {
+        "day": 11,
+        "susceptible": 945.69978,
+        "exposed": 20.937305,
+        "infectious": 20.665643,
+        "recovered": 12.697273
+      },
+      {
+        "day": 12,
+        "susceptible": 939.445861,
+        "exposed": 23.003762,
+        "infectious": 22.78654,
+        "recovered": 14.763837
+      },
+      {
+        "day": 13,
+        "susceptible": 932.595711,
+        "exposed": 25.25316,
+        "infectious": 25.108638,
+        "recovered": 17.042491
+      },
+      {
+        "day": 14,
+        "susceptible": 925.102524,
+        "exposed": 27.695715,
+        "infectious": 27.648406,
+        "recovered": 19.553355
+      },
+      {
+        "day": 15,
+        "susceptible": 916.917689,
+        "exposed": 30.341407,
+        "infectious": 30.422709,
+        "recovered": 22.318195
+      },
+      {
+        "day": 16,
+        "susceptible": 907.991251,
+        "exposed": 33.199564,
+        "infectious": 33.448719,
+        "recovered": 25.360466
+      },
+      {
+        "day": 17,
+        "susceptible": 898.272485,
+        "exposed": 36.278417,
+        "infectious": 36.74376,
+        "recovered": 28.705338
+      },
+      {
+        "day": 18,
+        "susceptible": 887.710594,
+        "exposed": 39.584625,
+        "infectious": 40.325067,
+        "recovered": 32.379714
+      },
+      {
+        "day": 19,
+        "susceptible": 876.255557,
+        "exposed": 43.122736,
+        "infectious": 44.209486,
+        "recovered": 36.412221
+      },
+      {
+        "day": 20,
+        "susceptible": 863.859139,
+        "exposed": 46.894607,
+        "infectious": 48.413084,
+        "recovered": 40.833169
+      },
+      {
+        "day": 21,
+        "susceptible": 850.476071,
+        "exposed": 50.898753,
+        "infectious": 52.950697,
+        "recovered": 45.674478
+      },
+      {
+        "day": 22,
+        "susceptible": 836.065415,
+        "exposed": 55.129659,
+        "infectious": 57.835378,
+        "recovered": 50.969548
+      },
+      {
+        "day": 23,
+        "susceptible": 820.592084,
+        "exposed": 59.577058,
+        "infectious": 63.077772,
+        "recovered": 56.753085
+      },
+      {
+        "day": 24,
+        "susceptible": 804.028525,
+        "exposed": 64.225205,
+        "infectious": 68.685407,
+        "recovered": 63.060863
+      },
+      {
+        "day": 25,
+        "susceptible": 786.356517,
+        "exposed": 69.052173,
+        "infectious": 74.661907,
+        "recovered": 69.929403
+      },
+      {
+        "day": 26,
+        "susceptible": 767.569036,
+        "exposed": 74.029219,
+        "infectious": 81.006151,
+        "recovered": 77.395594
+      },
+      {
+        "day": 27,
+        "susceptible": 747.672136,
+        "exposed": 79.120275,
+        "infectious": 87.71138,
+        "recovered": 85.496209
+      },
+      {
+        "day": 28,
+        "susceptible": 726.686743,
+        "exposed": 84.281614,
+        "infectious": 94.764297,
+        "recovered": 94.267347
+      },
+      {
+        "day": 29,
+        "susceptible": 704.650276,
+        "exposed": 89.461757,
+        "infectious": 102.14419,
+        "recovered": 103.743777
+      },
+      {
+        "day": 30,
+        "susceptible": 681.617978,
+        "exposed": 94.601704,
+        "infectious": 109.822122,
+        "recovered": 113.958196
+      },
+      {
+        "day": 31,
+        "susceptible": 657.663823,
+        "exposed": 99.635518,
+        "infectious": 117.760251,
+        "recovered": 124.940408
+      },
+      {
+        "day": 32,
+        "susceptible": 632.880893,
+        "exposed": 104.491344,
+        "infectious": 125.911329,
+        "recovered": 136.716433
+      },
+      {
+        "day": 33,
+        "susceptible": 607.381093,
+        "exposed": 109.092875,
+        "infectious": 134.218465,
+        "recovered": 149.307566
+      },
+      {
+        "day": 34,
+        "susceptible": 581.294131,
+        "exposed": 113.361263,
+        "infectious": 142.615194,
+        "recovered": 162.729413
+      },
+      {
+        "day": 35,
+        "susceptible": 554.765691,
+        "exposed": 117.21745,
+        "infectious": 151.025927,
+        "recovered": 176.990932
+      },
+      {
+        "day": 36,
+        "susceptible": 527.95481,
+        "exposed": 120.584841,
+        "infectious": 159.366824,
+        "recovered": 192.093525
+      },
+      {
+        "day": 37,
+        "susceptible": 501.030496,
+        "exposed": 123.392187,
+        "infectious": 167.54711,
+        "recovered": 208.030207
+      },
+      {
+        "day": 38,
+        "susceptible": 474.167708,
+        "exposed": 125.576537,
+        "infectious": 175.470837,
+        "recovered": 224.784918
+      },
+      {
+        "day": 39,
+        "susceptible": 447.542875,
+        "exposed": 127.086063,
+        "infectious": 183.03906,
+        "recovered": 242.332002
+      },
+      {
+        "day": 40,
+        "susceptible": 421.32917,
+        "exposed": 127.882555,
+        "infectious": 190.152367,
+        "recovered": 260.635908
+      },
+      {
+        "day": 41,
+        "susceptible": 395.691813,
+        "exposed": 127.943401,
+        "infectious": 196.713641,
+        "recovered": 279.651144
+      },
+      {
+        "day": 42,
+        "susceptible": 370.783661,
+        "exposed": 127.262873,
+        "infectious": 202.630957,
+        "recovered": 299.322509
+      },
+      {
+        "day": 43,
+        "susceptible": 346.741341,
+        "exposed": 125.852618,
+        "infectious": 207.820436,
+        "recovered": 319.585604
+      },
+      {
+        "day": 44,
+        "susceptible": 323.682161,
+        "exposed": 123.741274,
+        "infectious": 212.208916,
+        "recovered": 340.367648
+      },
+      {
+        "day": 45,
+        "susceptible": 301.701924,
+        "exposed": 120.973256,
+        "infectious": 215.73628,
+        "recovered": 361.58854
+      },
+      {
+        "day": 46,
+        "susceptible": 280.873748,
+        "exposed": 117.606781,
+        "infectious": 218.357303,
+        "recovered": 383.162168
+      },
+      {
+        "day": 47,
+        "susceptible": 261.247881,
+        "exposed": 113.711292,
+        "infectious": 220.042929,
+        "recovered": 404.997898
+      },
+      {
+        "day": 48,
+        "susceptible": 242.852442,
+        "exposed": 109.364473,
+        "infectious": 220.780894,
+        "recovered": 427.002191
+      },
+      {
+        "day": 49,
+        "susceptible": 225.694944,
+        "exposed": 104.649076,
+        "infectious": 220.5757,
+        "recovered": 449.08028
+      },
+      {
+        "day": 50,
+        "susceptible": 209.764442,
+        "exposed": 99.649763,
+        "infectious": 219.447945,
+        "recovered": 471.13785
+      },
+      {
+        "day": 51,
+        "susceptible": 195.034082,
+        "exposed": 94.450171,
+        "infectious": 217.433103,
+        "recovered": 493.082645
+      },
+      {
+        "day": 52,
+        "susceptible": 181.463885,
+        "exposed": 89.130334,
+        "infectious": 214.579827,
+        "recovered": 514.825955
+      },
+      {
+        "day": 53,
+        "susceptible": 169.003568,
+        "exposed": 83.764583,
+        "infectious": 210.947911,
+        "recovered": 536.283938
+      },
+      {
+        "day": 54,
+        "susceptible": 157.595264,
+        "exposed": 78.419971,
+        "infectious": 206.606036,
+        "recovered": 557.378729
+      },
+      {
+        "day": 55,
+        "susceptible": 147.176022,
+        "exposed": 73.155219,
+        "infectious": 201.629427,
+        "recovered": 578.039332
+      },
+      {
+        "day": 56,
+        "susceptible": 137.680016,
+        "exposed": 68.020181,
+        "infectious": 196.097528,
+        "recovered": 598.202275
+      },
+      {
+        "day": 57,
+        "susceptible": 129.040429,
+        "exposed": 63.055732,
+        "infectious": 190.091811,
+        "recovered": 617.812028
+      },
+      {
+        "day": 58,
+        "susceptible": 121.19098,
+        "exposed": 58.294035,
+        "infectious": 183.693777,
+        "recovered": 636.821209
+      },
+      {
+        "day": 59,
+        "susceptible": 114.06713,
+        "exposed": 53.759077,
+        "infectious": 176.983206,
+        "recovered": 655.190587
+      },
+      {
+        "day": 60,
+        "susceptible": 107.606981,
+        "exposed": 49.467411,
+        "infectious": 170.036701,
+        "recovered": 672.888907
+      },
+      {
+        "day": 61,
+        "susceptible": 101.751898,
+        "exposed": 45.429012,
+        "infectious": 162.926513,
+        "recovered": 689.892577
+      },
+      {
+        "day": 62,
+        "susceptible": 96.446911,
+        "exposed": 41.648196,
+        "infectious": 155.719664,
+        "recovered": 706.185229
+      },
+      {
+        "day": 63,
+        "susceptible": 91.640934,
+        "exposed": 38.124535,
+        "infectious": 148.477337,
+        "recovered": 721.757195
+      },
+      {
+        "day": 64,
+        "susceptible": 87.286821,
+        "exposed": 34.85374,
+        "infectious": 141.25451,
+        "recovered": 736.604929
+      },
+      {
+        "day": 65,
+        "susceptible": 83.341331,
+        "exposed": 31.828482,
+        "infectious": 134.099807,
+        "recovered": 750.73038
+      },
+      {
+        "day": 66,
+        "susceptible": 79.764993,
+        "exposed": 29.039124,
+        "infectious": 127.055523,
+        "recovered": 764.14036
+      },
+      {
+        "day": 67,
+        "susceptible": 76.521926,
+        "exposed": 26.474366,
+        "infectious": 120.157795,
+        "recovered": 776.845913
+      },
+      {
+        "day": 68,
+        "susceptible": 73.57962,
+        "exposed": 24.121798,
+        "infectious": 113.436889,
+        "recovered": 788.861692
+      },
+      {
+        "day": 69,
+        "susceptible": 70.908694,
+        "exposed": 21.968365,
+        "infectious": 106.91756,
+        "recovered": 800.205381
+      },
+      {
+        "day": 70,
+        "susceptible": 68.482651,
+        "exposed": 20.000735,
+        "infectious": 100.619477,
+        "recovered": 810.897137
+      },
+      {
+        "day": 71,
+        "susceptible": 66.277631,
+        "exposed": 18.205608,
+        "infectious": 94.557676,
+        "recovered": 820.959085
+      },
+      {
+        "day": 72,
+        "susceptible": 64.272172,
+        "exposed": 16.569945,
+        "infectious": 88.74303,
+        "recovered": 830.414852
+      },
+      {
+        "day": 73,
+        "susceptible": 62.446986,
+        "exposed": 15.081143,
+        "infectious": 83.182716,
+        "recovered": 839.289155
+      },
+      {
+        "day": 74,
+        "susceptible": 60.784743,
+        "exposed": 13.727157,
+        "infectious": 77.880673,
+        "recovered": 847.607427
+      },
+      {
+        "day": 75,
+        "susceptible": 59.269877,
+        "exposed": 12.496592,
+        "infectious": 72.838037,
+        "recovered": 855.395494
+      },
+      {
+        "day": 76,
+        "susceptible": 57.888404,
+        "exposed": 11.378746,
+        "infectious": 68.053552,
+        "recovered": 862.679298
+      },
+      {
+        "day": 77,
+        "susceptible": 56.62776,
+        "exposed": 10.363641,
+        "infectious": 63.523946,
+        "recovered": 869.484653
+      },
+      {
+        "day": 78,
+        "susceptible": 55.47665,
+        "exposed": 9.442022,
+        "infectious": 59.244279,
+        "recovered": 875.837048
+      },
+      {
+        "day": 79,
+        "susceptible": 54.424915,
+        "exposed": 8.605354,
+        "infectious": 55.208256,
+        "recovered": 881.761476
+      },
+      {
+        "day": 80,
+        "susceptible": 53.463409,
+        "exposed": 7.845788,
+        "infectious": 51.408501,
+        "recovered": 887.282301
+      },
+      {
+        "day": 81,
+        "susceptible": 52.583898,
+        "exposed": 7.156142,
+        "infectious": 47.836809,
+        "recovered": 892.423151
+      },
+      {
+        "day": 82,
+        "susceptible": 51.778955,
+        "exposed": 6.529857,
+        "infectious": 44.484356,
+        "recovered": 897.206832
+      },
+      {
+        "day": 83,
+        "susceptible": 51.041882,
+        "exposed": 5.960958,
+        "infectious": 41.341892,
+        "recovered": 901.655268
+      },
+      {
+        "day": 84,
+        "susceptible": 50.366628,
+        "exposed": 5.44402,
+        "infectious": 38.399894,
+        "recovered": 905.789457
+      },
+      {
+        "day": 85,
+        "susceptible": 49.747725,
+        "exposed": 4.97412,
+        "infectious": 35.648709,
+        "recovered": 909.629447
+      },
+      {
+        "day": 86,
+        "susceptible": 49.180223,
+        "exposed": 4.546797,
+        "infectious": 33.078662,
+        "recovered": 913.194317
+      },
+      {
+        "day": 87,
+        "susceptible": 48.659642,
+        "exposed": 4.158019,
+        "infectious": 30.680155,
+        "recovered": 916.502184
+      },
+      {
+        "day": 88,
+        "susceptible": 48.181919,
+        "exposed": 3.804138,
+        "infectious": 28.443744,
+        "recovered": 919.570199
+      },
+      {
+        "day": 89,
+        "susceptible": 47.743367,
+        "exposed": 3.481863,
+        "infectious": 26.360197,
+        "recovered": 922.414574
+      },
+      {
+        "day": 90,
+        "susceptible": 47.340639,
+        "exposed": 3.188218,
+        "infectious": 24.42055,
+        "recovered": 925.050593
+      }
+    ],
+    "notice": "Research illustration only. Not an actual outbreak forecast, clinical advice or public-health decision."
+  },
+  "lower_rate": {
+    "schema_version": 1,
+    "data_state": "synthetic",
+    "source_kind": "fictional_preset",
+    "source": "EpiSPY classroom scenario (fictional)",
+    "observed_at": null,
+    "simulated_observed_at": null,
+    "calibrated": false,
+    "clinical_advice": false,
+    "operational_use_allowed": false,
+    "forecast": null,
+    "risk": null,
+    "recommendations": [],
+    "scenario": "lower_rate",
+    "days": 90,
+    "assumptions": {
+      "population": 1000,
+      "initial": {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      "beta": 0.18,
+      "sigma": 0.2,
+      "gamma": 0.1,
+      "time_step_days": 1,
+      "description": "Fixed hypothetical rates, closed uniform-mixing population"
+    },
+    "trajectory": [
+      {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      {
+        "day": 1,
+        "susceptible": 984.1135,
+        "exposed": 8.8865,
+        "infectious": 6.5,
+        "recovered": 0.5
+      },
+      {
+        "day": 2,
+        "susceptible": 982.962087,
+        "exposed": 8.260613,
+        "infectious": 7.6273,
+        "recovered": 1.15
+      },
+      {
+        "day": 3,
+        "susceptible": 981.612565,
+        "exposed": 7.958013,
+        "infectious": 8.516693,
+        "recovered": 1.91273
+      },
+      {
+        "day": 4,
+        "susceptible": 980.107748,
+        "exposed": 7.871227,
+        "infectious": 9.256626,
+        "recovered": 2.764399
+      },
+      {
+        "day": 5,
+        "susceptible": 978.4747,
+        "exposed": 7.93003,
+        "infectious": 9.905209,
+        "recovered": 3.690062
+      },
+      {
+        "day": 6,
+        "susceptible": 976.730141,
+        "exposed": 8.088583,
+        "infectious": 10.500694,
+        "recovered": 4.680583
+      },
+      {
+        "day": 7,
+        "susceptible": 974.883999,
+        "exposed": 8.317008,
+        "infectious": 11.068341,
+        "recovered": 5.730652
+      },
+      {
+        "day": 8,
+        "susceptible": 972.941736,
+        "exposed": 8.595869,
+        "infectious": 11.624909,
+        "recovered": 6.837486
+      },
+      {
+        "day": 9,
+        "susceptible": 970.905871,
+        "exposed": 8.91256,
+        "infectious": 12.181592,
+        "recovered": 7.999977
+      },
+      {
+        "day": 10,
+        "susceptible": 968.776979,
+        "exposed": 9.25894,
+        "infectious": 12.745944,
+        "recovered": 9.218136
+      },
+      {
+        "day": 11,
+        "susceptible": 966.554343,
+        "exposed": 9.629788,
+        "infectious": 13.323138,
+        "recovered": 10.492731
+      },
+      {
+        "day": 12,
+        "susceptible": 964.236387,
+        "exposed": 10.021787,
+        "infectious": 13.916782,
+        "recovered": 11.825044
+      },
+      {
+        "day": 13,
+        "susceptible": 961.820954,
+        "exposed": 10.432862,
+        "infectious": 14.529461,
+        "recovered": 13.216723
+      },
+      {
+        "day": 14,
+        "susceptible": 959.305501,
+        "exposed": 10.861743,
+        "infectious": 15.163087,
+        "recovered": 14.669669
+      },
+      {
+        "day": 15,
+        "susceptible": 956.687215,
+        "exposed": 11.30768,
+        "infectious": 15.819127,
+        "recovered": 16.185977
+      },
+      {
+        "day": 16,
+        "susceptible": 953.963103,
+        "exposed": 11.770256,
+        "infectious": 16.49875,
+        "recovered": 17.76789
+      },
+      {
+        "day": 17,
+        "susceptible": 951.130047,
+        "exposed": 12.249261,
+        "infectious": 17.202927,
+        "recovered": 19.417765
+      },
+      {
+        "day": 18,
+        "susceptible": 948.184847,
+        "exposed": 12.744608,
+        "infectious": 17.932486,
+        "recovered": 21.138058
+      },
+      {
+        "day": 19,
+        "susceptible": 945.124251,
+        "exposed": 13.256283,
+        "infectious": 18.688159,
+        "recovered": 22.931307
+      },
+      {
+        "day": 20,
+        "susceptible": 941.944978,
+        "exposed": 13.7843,
+        "infectious": 19.4706,
+        "recovered": 24.800122
+      },
+      {
+        "day": 21,
+        "susceptible": 938.643735,
+        "exposed": 14.328682,
+        "infectious": 20.2804,
+        "recovered": 26.747182
+      },
+      {
+        "day": 22,
+        "susceptible": 935.217243,
+        "exposed": 14.889438,
+        "infectious": 21.118096,
+        "recovered": 28.775222
+      },
+      {
+        "day": 23,
+        "susceptible": 931.662241,
+        "exposed": 15.466552,
+        "infectious": 21.984174,
+        "recovered": 30.887032
+      },
+      {
+        "day": 24,
+        "susceptible": 927.975513,
+        "exposed": 16.05997,
+        "infectious": 22.879067,
+        "recovered": 33.08545
+      },
+      {
+        "day": 25,
+        "susceptible": 924.153894,
+        "exposed": 16.669595,
+        "infectious": 23.803155,
+        "recovered": 35.373356
+      },
+      {
+        "day": 26,
+        "susceptible": 920.194294,
+        "exposed": 17.295276,
+        "infectious": 24.756758,
+        "recovered": 37.753672
+      },
+      {
+        "day": 27,
+        "susceptible": 916.093709,
+        "exposed": 17.936806,
+        "infectious": 25.740138,
+        "recovered": 40.229348
+      },
+      {
+        "day": 28,
+        "susceptible": 911.849241,
+        "exposed": 18.593913,
+        "infectious": 26.753485,
+        "recovered": 42.803361
+      },
+      {
+        "day": 29,
+        "susceptible": 907.458115,
+        "exposed": 19.266256,
+        "infectious": 27.796919,
+        "recovered": 45.47871
+      },
+      {
+        "day": 30,
+        "susceptible": 902.917698,
+        "exposed": 19.953422,
+        "infectious": 28.870478,
+        "recovered": 48.258402
+      },
+      {
+        "day": 31,
+        "susceptible": 898.225518,
+        "exposed": 20.654918,
+        "infectious": 29.974115,
+        "recovered": 51.14545
+      },
+      {
+        "day": 32,
+        "susceptible": 893.379285,
+        "exposed": 21.370167,
+        "infectious": 31.107687,
+        "recovered": 54.142861
+      },
+      {
+        "day": 33,
+        "susceptible": 888.376912,
+        "exposed": 22.098507,
+        "infectious": 32.270952,
+        "recovered": 57.25363
+      },
+      {
+        "day": 34,
+        "susceptible": 883.216534,
+        "exposed": 22.839184,
+        "infectious": 33.463558,
+        "recovered": 60.480725
+      },
+      {
+        "day": 35,
+        "susceptible": 877.896532,
+        "exposed": 23.591349,
+        "infectious": 34.685039,
+        "recovered": 63.827081
+      },
+      {
+        "day": 36,
+        "susceptible": 872.415554,
+        "exposed": 24.354057,
+        "infectious": 35.934805,
+        "recovered": 67.295585
+      },
+      {
+        "day": 37,
+        "susceptible": 866.772539,
+        "exposed": 25.12626,
+        "infectious": 37.212136,
+        "recovered": 70.889065
+      },
+      {
+        "day": 38,
+        "susceptible": 860.966737,
+        "exposed": 25.906811,
+        "infectious": 38.516174,
+        "recovered": 74.610279
+      },
+      {
+        "day": 39,
+        "susceptible": 854.997731,
+        "exposed": 26.694454,
+        "infectious": 39.845919,
+        "recovered": 78.461896
+      },
+      {
+        "day": 40,
+        "susceptible": 848.86546,
+        "exposed": 27.487834,
+        "infectious": 41.200218,
+        "recovered": 82.446488
+      },
+      {
+        "day": 41,
+        "susceptible": 842.570241,
+        "exposed": 28.285487,
+        "infectious": 42.577763,
+        "recovered": 86.56651
+      },
+      {
+        "day": 42,
+        "susceptible": 836.112785,
+        "exposed": 29.085846,
+        "infectious": 43.977084,
+        "recovered": 90.824286
+      },
+      {
+        "day": 43,
+        "susceptible": 829.49422,
+        "exposed": 29.887241,
+        "infectious": 45.396545,
+        "recovered": 95.221994
+      },
+      {
+        "day": 44,
+        "susceptible": 822.716109,
+        "exposed": 30.687904,
+        "infectious": 46.834338,
+        "recovered": 99.761649
+      },
+      {
+        "day": 45,
+        "susceptible": 815.780464,
+        "exposed": 31.485968,
+        "infectious": 48.288485,
+        "recovered": 104.445083
+      },
+      {
+        "day": 46,
+        "susceptible": 808.689759,
+        "exposed": 32.279479,
+        "infectious": 49.75683,
+        "recovered": 109.273931
+      },
+      {
+        "day": 47,
+        "susceptible": 801.446948,
+        "exposed": 33.066394,
+        "infectious": 51.237043,
+        "recovered": 114.249614
+      },
+      {
+        "day": 48,
+        "susceptible": 794.055469,
+        "exposed": 33.844595,
+        "infectious": 52.726618,
+        "recovered": 119.373318
+      },
+      {
+        "day": 49,
+        "susceptible": 786.519255,
+        "exposed": 34.61189,
+        "infectious": 54.222875,
+        "recovered": 124.64598
+      },
+      {
+        "day": 50,
+        "susceptible": 778.842734,
+        "exposed": 35.366033,
+        "infectious": 55.722965,
+        "recovered": 130.068268
+      },
+      {
+        "day": 51,
+        "susceptible": 771.030837,
+        "exposed": 36.104723,
+        "infectious": 57.223875,
+        "recovered": 135.640564
+      },
+      {
+        "day": 52,
+        "susceptible": 763.08899,
+        "exposed": 36.825625,
+        "infectious": 58.722432,
+        "recovered": 141.362952
+      },
+      {
+        "day": 53,
+        "susceptible": 755.023111,
+        "exposed": 37.52638,
+        "infectious": 60.215314,
+        "recovered": 147.235195
+      },
+      {
+        "day": 54,
+        "susceptible": 746.839599,
+        "exposed": 38.204616,
+        "infectious": 61.699059,
+        "recovered": 153.256727
+      },
+      {
+        "day": 55,
+        "susceptible": 738.545325,
+        "exposed": 38.857967,
+        "infectious": 63.170076,
+        "recovered": 159.426632
+      },
+      {
+        "day": 56,
+        "susceptible": 730.147611,
+        "exposed": 39.484087,
+        "infectious": 64.624662,
+        "recovered": 165.74364
+      },
+      {
+        "day": 57,
+        "susceptible": 721.654214,
+        "exposed": 40.080667,
+        "infectious": 66.059013,
+        "recovered": 172.206106
+      },
+      {
+        "day": 58,
+        "susceptible": 713.073296,
+        "exposed": 40.645451,
+        "infectious": 67.469245,
+        "recovered": 178.812007
+      },
+      {
+        "day": 59,
+        "susceptible": 704.413403,
+        "exposed": 41.176254,
+        "infectious": 68.851411,
+        "recovered": 185.558932
+      },
+      {
+        "day": 60,
+        "susceptible": 695.683429,
+        "exposed": 41.670978,
+        "infectious": 70.201521,
+        "recovered": 192.444073
+      },
+      {
+        "day": 61,
+        "susceptible": 686.892583,
+        "exposed": 42.127628,
+        "infectious": 71.515564,
+        "recovered": 199.464225
+      },
+      {
+        "day": 62,
+        "susceptible": 678.050351,
+        "exposed": 42.544334,
+        "infectious": 72.789533,
+        "recovered": 206.615782
+      },
+      {
+        "day": 63,
+        "susceptible": 669.166456,
+        "exposed": 42.919362,
+        "infectious": 74.019447,
+        "recovered": 213.894735
+      },
+      {
+        "day": 64,
+        "susceptible": 660.250817,
+        "exposed": 43.251129,
+        "infectious": 75.201375,
+        "recovered": 221.29668
+      },
+      {
+        "day": 65,
+        "susceptible": 651.313498,
+        "exposed": 43.538222,
+        "infectious": 76.331463,
+        "recovered": 228.816817
+      },
+      {
+        "day": 66,
+        "susceptible": 642.36467,
+        "exposed": 43.779406,
+        "infectious": 77.405961,
+        "recovered": 236.449963
+      },
+      {
+        "day": 67,
+        "susceptible": 633.414556,
+        "exposed": 43.973638,
+        "infectious": 78.421246,
+        "recovered": 244.190559
+      },
+      {
+        "day": 68,
+        "susceptible": 624.473388,
+        "exposed": 44.120079,
+        "infectious": 79.373849,
+        "recovered": 252.032684
+      },
+      {
+        "day": 69,
+        "susceptible": 615.551354,
+        "exposed": 44.218097,
+        "infectious": 80.26048,
+        "recovered": 259.970069
+      },
+      {
+        "day": 70,
+        "susceptible": 606.658553,
+        "exposed": 44.267278,
+        "infectious": 81.078051,
+        "recovered": 267.996117
+      },
+      {
+        "day": 71,
+        "susceptible": 597.804948,
+        "exposed": 44.267428,
+        "infectious": 81.823702,
+        "recovered": 276.103922
+      },
+      {
+        "day": 72,
+        "susceptible": 589.000318,
+        "exposed": 44.218573,
+        "infectious": 82.494817,
+        "recovered": 284.286292
+      },
+      {
+        "day": 73,
+        "susceptible": 580.254213,
+        "exposed": 44.120963,
+        "infectious": 83.08905,
+        "recovered": 292.535774
+      },
+      {
+        "day": 74,
+        "susceptible": 571.575914,
+        "exposed": 43.975069,
+        "infectious": 83.604338,
+        "recovered": 300.844679
+      },
+      {
+        "day": 75,
+        "susceptible": 562.974393,
+        "exposed": 43.781576,
+        "infectious": 84.038918,
+        "recovered": 309.205113
+      },
+      {
+        "day": 76,
+        "susceptible": 554.458277,
+        "exposed": 43.541378,
+        "infectious": 84.391341,
+        "recovered": 317.609005
+      },
+      {
+        "day": 77,
+        "susceptible": 546.035811,
+        "exposed": 43.255568,
+        "infectious": 84.660483,
+        "recovered": 326.048139
+      },
+      {
+        "day": 78,
+        "susceptible": 537.714833,
+        "exposed": 42.925432,
+        "infectious": 84.845548,
+        "recovered": 334.514187
+      },
+      {
+        "day": 79,
+        "susceptible": 529.502745,
+        "exposed": 42.552434,
+        "infectious": 84.94608,
+        "recovered": 342.998742
+      },
+      {
+        "day": 80,
+        "susceptible": 521.406492,
+        "exposed": 42.1382,
+        "infectious": 84.961958,
+        "recovered": 351.49335
+      },
+      {
+        "day": 81,
+        "susceptible": 513.432543,
+        "exposed": 41.684509,
+        "infectious": 84.893403,
+        "recovered": 359.989546
+      },
+      {
+        "day": 82,
+        "susceptible": 505.586877,
+        "exposed": 41.193273,
+        "infectious": 84.740964,
+        "recovered": 368.478886
+      },
+      {
+        "day": 83,
+        "susceptible": 497.874971,
+        "exposed": 40.666524,
+        "infectious": 84.505522,
+        "recovered": 376.952982
+      },
+      {
+        "day": 84,
+        "susceptible": 490.301798,
+        "exposed": 40.106393,
+        "infectious": 84.188275,
+        "recovered": 385.403534
+      },
+      {
+        "day": 85,
+        "susceptible": 482.871819,
+        "exposed": 39.515093,
+        "infectious": 83.790726,
+        "recovered": 393.822362
+      },
+      {
+        "day": 86,
+        "susceptible": 475.588986,
+        "exposed": 38.894907,
+        "infectious": 83.314672,
+        "recovered": 402.201435
+      },
+      {
+        "day": 87,
+        "susceptible": 468.456749,
+        "exposed": 38.248163,
+        "infectious": 82.762186,
+        "recovered": 410.532902
+      },
+      {
+        "day": 88,
+        "susceptible": 461.478058,
+        "exposed": 37.577221,
+        "infectious": 82.1356,
+        "recovered": 418.80912
+      },
+      {
+        "day": 89,
+        "susceptible": 454.655378,
+        "exposed": 36.884457,
+        "infectious": 81.437484,
+        "recovered": 427.02268
+      },
+      {
+        "day": 90,
+        "susceptible": 447.9907,
+        "exposed": 36.172244,
+        "infectious": 80.670627,
+        "recovered": 435.166429
+      }
+    ],
+    "notice": "Research illustration only. Not an actual outbreak forecast, clinical advice or public-health decision."
+  },
+  "higher_rate": {
+    "schema_version": 1,
+    "data_state": "synthetic",
+    "source_kind": "fictional_preset",
+    "source": "EpiSPY classroom scenario (fictional)",
+    "observed_at": null,
+    "simulated_observed_at": null,
+    "calibrated": false,
+    "clinical_advice": false,
+    "operational_use_allowed": false,
+    "forecast": null,
+    "risk": null,
+    "recommendations": [],
+    "scenario": "higher_rate",
+    "days": 90,
+    "assumptions": {
+      "population": 1000,
+      "initial": {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      "beta": 0.5,
+      "sigma": 0.2,
+      "gamma": 0.1,
+      "time_step_days": 1,
+      "description": "Fixed hypothetical rates, closed uniform-mixing population"
+    },
+    "trajectory": [
+      {
+        "day": 0,
+        "susceptible": 985.0,
+        "exposed": 10.0,
+        "infectious": 5.0,
+        "recovered": 0.0
+      },
+      {
+        "day": 1,
+        "susceptible": 982.5375,
+        "exposed": 10.4625,
+        "infectious": 6.5,
+        "recovered": 0.5
+      },
+      {
+        "day": 2,
+        "susceptible": 979.344253,
+        "exposed": 11.563247,
+        "infectious": 7.9425,
+        "recovered": 1.15
+      },
+      {
+        "day": 3,
+        "susceptible": 975.455032,
+        "exposed": 13.139818,
+        "infectious": 9.460899,
+        "recovered": 1.94425
+      },
+      {
+        "day": 4,
+        "susceptible": 970.840691,
+        "exposed": 15.126196,
+        "infectious": 11.142773,
+        "recovered": 2.89034
+      },
+      {
+        "day": 5,
+        "susceptible": 965.431763,
+        "exposed": 17.509885,
+        "infectious": 13.053735,
+        "recovered": 4.004617
+      },
+      {
+        "day": 6,
+        "susceptible": 959.130517,
+        "exposed": 20.309153,
+        "infectious": 15.250338,
+        "recovered": 5.309991
+      },
+      {
+        "day": 7,
+        "susceptible": 951.816985,
+        "exposed": 23.560855,
+        "infectious": 17.787135,
+        "recovered": 6.835025
+      },
+      {
+        "day": 8,
+        "susceptible": 943.351936,
+        "exposed": 27.313733,
+        "infectious": 20.720593,
+        "recovered": 8.613738
+      },
+      {
+        "day": 9,
+        "susceptible": 933.57853,
+        "exposed": 31.624392,
+        "infectious": 24.11128,
+        "recovered": 10.685797
+      },
+      {
+        "day": 10,
+        "susceptible": 922.323644,
+        "exposed": 36.5544,
+        "infectious": 28.025031,
+        "recovered": 13.096925
+      },
+      {
+        "day": 11,
+        "susceptible": 909.39957,
+        "exposed": 42.167594,
+        "infectious": 32.533408,
+        "recovered": 15.899428
+      },
+      {
+        "day": 12,
+        "susceptible": 894.606636,
+        "exposed": 48.527009,
+        "infectious": 37.713586,
+        "recovered": 19.152769
+      },
+      {
+        "day": 13,
+        "susceptible": 877.737224,
+        "exposed": 55.691019,
+        "infectious": 43.647629,
+        "recovered": 22.924128
+      },
+      {
+        "day": 14,
+        "susceptible": 858.58165,
+        "exposed": 63.70839,
+        "infectious": 50.42107,
+        "recovered": 27.288891
+      },
+      {
+        "day": 15,
+        "susceptible": 836.936347,
+        "exposed": 72.612014,
+        "infectious": 58.120641,
+        "recovered": 32.330998
+      },
+      {
+        "day": 16,
+        "susceptible": 812.614709,
+        "exposed": 82.41125,
+        "infectious": 66.83098,
+        "recovered": 38.143062
+      },
+      {
+        "day": 17,
+        "susceptible": 785.46079,
+        "exposed": 93.082918,
+        "infectious": 76.630132,
+        "recovered": 44.82616
+      },
+      {
+        "day": 18,
+        "susceptible": 755.365808,
+        "exposed": 104.561317,
+        "infectious": 87.583702,
+        "recovered": 52.489173
+      },
+      {
+        "day": 19,
+        "susceptible": 722.286941,
+        "exposed": 116.72792,
+        "infectious": 99.737595,
+        "recovered": 61.247543
+      },
+      {
+        "day": 20,
+        "susceptible": 686.26736,
+        "exposed": 129.401918,
+        "infectious": 113.10942,
+        "recovered": 71.221303
+      },
+      {
+        "day": 21,
+        "susceptible": 647.455709,
+        "exposed": 142.333186,
+        "infectious": 127.678861,
+        "recovered": 82.532245
+      },
+      {
+        "day": 22,
+        "susceptible": 606.122505,
+        "exposed": 155.199752,
+        "infectious": 143.377612,
+        "recovered": 95.300131
+      },
+      {
+        "day": 23,
+        "susceptible": 562.670306,
+        "exposed": 167.612001,
+        "infectious": 160.079802,
+        "recovered": 109.637892
+      },
+      {
+        "day": 24,
+        "susceptible": 517.634231,
+        "exposed": 179.125676,
+        "infectious": 177.594221,
+        "recovered": 125.645872
+      },
+      {
+        "day": 25,
+        "susceptible": 471.669806,
+        "exposed": 189.264965,
+        "infectious": 195.659935,
+        "recovered": 143.405294
+      },
+      {
+        "day": 26,
+        "susceptible": 425.526365,
+        "exposed": 197.555414,
+        "infectious": 213.946934,
+        "recovered": 162.971288
+      },
+      {
+        "day": 27,
+        "susceptible": 380.006334,
+        "exposed": 203.564361,
+        "infectious": 232.063323,
+        "recovered": 184.365981
+      },
+      {
+        "day": 28,
+        "susceptible": 335.913568,
+        "exposed": 206.944255,
+        "infectious": 249.569863,
+        "recovered": 207.572313
+      },
+      {
+        "day": 29,
+        "susceptible": 293.996616,
+        "exposed": 207.472356,
+        "infectious": 266.001728,
+        "recovered": 232.5293
+      },
+      {
+        "day": 30,
+        "susceptible": 254.894812,
+        "exposed": 205.079689,
+        "infectious": 280.896026,
+        "recovered": 259.129473
+      },
+      {
+        "day": 31,
+        "susceptible": 219.095342,
+        "exposed": 199.863221,
+        "infectious": 293.822362,
+        "recovered": 287.219075
+      },
+      {
+        "day": 32,
+        "susceptible": 186.907787,
+        "exposed": 192.078132,
+        "infectious": 304.41277,
+        "recovered": 316.601311
+      },
+      {
+        "day": 33,
+        "susceptible": 158.459228,
+        "exposed": 182.111064,
+        "infectious": 312.387119,
+        "recovered": 347.042588
+      },
+      {
+        "day": 34,
+        "susceptible": 133.708917,
+        "exposed": 170.439162,
+        "infectious": 317.57062,
+        "recovered": 378.2813
+      },
+      {
+        "day": 35,
+        "susceptible": 112.477906,
+        "exposed": 157.582342,
+        "infectious": 319.90139,
+        "recovered": 410.038362
+      },
+      {
+        "day": 36,
+        "susceptible": 94.486986,
+        "exposed": 144.056793,
+        "infectious": 319.42772,
+        "recovered": 442.028501
+      },
+      {
+        "day": 37,
+        "susceptible": 79.396105,
+        "exposed": 130.336315,
+        "infectious": 316.296306,
+        "recovered": 473.971273
+      },
+      {
+        "day": 38,
+        "susceptible": 66.839758,
+        "exposed": 116.8254,
+        "infectious": 310.733939,
+        "recovered": 505.600904
+      },
+      {
+        "day": 39,
+        "susceptible": 56.455067,
+        "exposed": 103.84501,
+        "infectious": 303.025625,
+        "recovered": 536.674298
+      },
+      {
+        "day": 40,
+        "susceptible": 47.901401,
+        "exposed": 91.629674,
+        "infectious": 293.492064,
+        "recovered": 566.97686
+      },
+      {
+        "day": 41,
+        "susceptible": 40.872061,
+        "exposed": 80.33308,
+        "infectious": 282.468793,
+        "recovered": 596.326067
+      },
+      {
+        "day": 42,
+        "susceptible": 35.09952,
+        "exposed": 70.039005,
+        "infectious": 270.28853,
+        "recovered": 624.572946
+      },
+      {
+        "day": 43,
+        "susceptible": 30.356021,
+        "exposed": 60.774703,
+        "infectious": 257.267478,
+        "recovered": 651.601799
+      },
+      {
+        "day": 44,
+        "susceptible": 26.451212,
+        "exposed": 52.524571,
+        "infectious": 243.69567,
+        "recovered": 677.328547
+      },
+      {
+        "day": 45,
+        "susceptible": 23.22819,
+        "exposed": 45.242679,
+        "infectious": 229.831017,
+        "recovered": 701.698114
+      },
+      {
+        "day": 46,
+        "susceptible": 20.55891,
+        "exposed": 38.863423,
+        "infectious": 215.896452,
+        "recovered": 724.681215
+      },
+      {
+        "day": 47,
+        "susceptible": 18.339612,
+        "exposed": 33.310036,
+        "infectious": 202.079491,
+        "recovered": 746.270861
+      },
+      {
+        "day": 48,
+        "susceptible": 16.486583,
+        "exposed": 28.501059,
+        "infectious": 188.533549,
+        "recovered": 766.47881
+      },
+      {
+        "day": 49,
+        "susceptible": 14.932446,
+        "exposed": 24.354984,
+        "infectious": 175.380406,
+        "recovered": 785.332165
+      },
+      {
+        "day": 50,
+        "susceptible": 13.623016,
+        "exposed": 20.793416,
+        "infectious": 162.713362,
+        "recovered": 802.870205
+      },
+      {
+        "day": 51,
+        "susceptible": 12.514693,
+        "exposed": 17.743056,
+        "infectious": 150.600709,
+        "recovered": 819.141541
+      },
+      {
+        "day": 52,
+        "susceptible": 11.572332,
+        "exposed": 15.136806,
+        "infectious": 139.089249,
+        "recovered": 834.201612
+      },
+      {
+        "day": 53,
+        "susceptible": 10.767539,
+        "exposed": 12.914238,
+        "infectious": 128.207686,
+        "recovered": 848.110537
+      },
+      {
+        "day": 54,
+        "susceptible": 10.077298,
+        "exposed": 11.021631,
+        "infectious": 117.969765,
+        "recovered": 860.931306
+      },
+      {
+        "day": 55,
+        "susceptible": 9.48289,
+        "exposed": 9.411713,
+        "infectious": 108.377115,
+        "recovered": 872.728282
+      },
+      {
+        "day": 56,
+        "susceptible": 8.969026,
+        "exposed": 8.043235,
+        "infectious": 99.421746,
+        "recovered": 883.565994
+      },
+      {
+        "day": 57,
+        "susceptible": 8.523168,
+        "exposed": 6.880446,
+        "infectious": 91.088218,
+        "recovered": 893.508168
+      },
+      {
+        "day": 58,
+        "susceptible": 8.134988,
+        "exposed": 5.892537,
+        "infectious": 83.355485,
+        "recovered": 902.61699
+      },
+      {
+        "day": 59,
+        "susceptible": 7.79594,
+        "exposed": 5.053077,
+        "infectious": 76.198444,
+        "recovered": 910.952539
+      },
+      {
+        "day": 60,
+        "susceptible": 7.49892,
+        "exposed": 4.339481,
+        "infectious": 69.589215,
+        "recovered": 918.572383
+      },
+      {
+        "day": 61,
+        "susceptible": 7.237998,
+        "exposed": 3.732507,
+        "infectious": 63.49819,
+        "recovered": 925.531305
+      },
+      {
+        "day": 62,
+        "susceptible": 7.008199,
+        "exposed": 3.215805,
+        "infectious": 57.894872,
+        "recovered": 931.881124
+      },
+      {
+        "day": 63,
+        "susceptible": 6.805329,
+        "exposed": 2.775514,
+        "infectious": 52.748546,
+        "recovered": 937.670611
+      },
+      {
+        "day": 64,
+        "susceptible": 6.625844,
+        "exposed": 2.399897,
+        "infectious": 48.028794,
+        "recovered": 942.945466
+      },
+      {
+        "day": 65,
+        "susceptible": 6.466728,
+        "exposed": 2.079033,
+        "infectious": 43.705894,
+        "recovered": 947.748345
+      },
+      {
+        "day": 66,
+        "susceptible": 6.325411,
+        "exposed": 1.804543,
+        "infectious": 39.751111,
+        "recovered": 952.118934
+      },
+      {
+        "day": 67,
+        "susceptible": 6.19969,
+        "exposed": 1.569356,
+        "infectious": 36.136909,
+        "recovered": 956.094046
+      },
+      {
+        "day": 68,
+        "susceptible": 6.087671,
+        "exposed": 1.367503,
+        "infectious": 32.837089,
+        "recovered": 959.707736
+      },
+      {
+        "day": 69,
+        "susceptible": 5.98772,
+        "exposed": 1.193953,
+        "infectious": 29.826881,
+        "recovered": 962.991445
+      },
+      {
+        "day": 70,
+        "susceptible": 5.898423,
+        "exposed": 1.04446,
+        "infectious": 27.082984,
+        "recovered": 965.974133
+      },
+      {
+        "day": 71,
+        "susceptible": 5.818549,
+        "exposed": 0.915442,
+        "infectious": 24.583577,
+        "recovered": 968.682432
+      },
+      {
+        "day": 72,
+        "susceptible": 5.747029,
+        "exposed": 0.803874,
+        "infectious": 22.308308,
+        "recovered": 971.14079
+      },
+      {
+        "day": 73,
+        "susceptible": 5.682926,
+        "exposed": 0.707202,
+        "infectious": 20.238252,
+        "recovered": 973.37162
+      },
+      {
+        "day": 74,
+        "susceptible": 5.625419,
+        "exposed": 0.623268,
+        "infectious": 18.355867,
+        "recovered": 975.395445
+      },
+      {
+        "day": 75,
+        "susceptible": 5.57379,
+        "exposed": 0.550244,
+        "infectious": 16.644934,
+        "recovered": 977.231032
+      },
+      {
+        "day": 76,
+        "susceptible": 5.527402,
+        "exposed": 0.486583,
+        "infectious": 15.090489,
+        "recovered": 978.895526
+      },
+      {
+        "day": 77,
+        "susceptible": 5.485696,
+        "exposed": 0.430972,
+        "infectious": 13.678757,
+        "recovered": 980.404575
+      },
+      {
+        "day": 78,
+        "susceptible": 5.448178,
+        "exposed": 0.382296,
+        "infectious": 12.397076,
+        "recovered": 981.77245
+      },
+      {
+        "day": 79,
+        "susceptible": 5.414407,
+        "exposed": 0.339608,
+        "infectious": 11.233827,
+        "recovered": 983.012158
+      },
+      {
+        "day": 80,
+        "susceptible": 5.383995,
+        "exposed": 0.302099,
+        "infectious": 10.178366,
+        "recovered": 984.135541
+      },
+      {
+        "day": 81,
+        "susceptible": 5.356595,
+        "exposed": 0.269079,
+        "infectious": 9.220949,
+        "recovered": 985.153377
+      },
+      {
+        "day": 82,
+        "susceptible": 5.331898,
+        "exposed": 0.23996,
+        "infectious": 8.35267,
+        "recovered": 986.075472
+      },
+      {
+        "day": 83,
+        "susceptible": 5.30963,
+        "exposed": 0.214235,
+        "infectious": 7.565395,
+        "recovered": 986.910739
+      },
+      {
+        "day": 84,
+        "susceptible": 5.289546,
+        "exposed": 0.191473,
+        "infectious": 6.851703,
+        "recovered": 987.667279
+      },
+      {
+        "day": 85,
+        "susceptible": 5.271424,
+        "exposed": 0.1713,
+        "infectious": 6.204827,
+        "recovered": 988.352449
+      },
+      {
+        "day": 86,
+        "susceptible": 5.25507,
+        "exposed": 0.153394,
+        "infectious": 5.618604,
+        "recovered": 988.972932
+      },
+      {
+        "day": 87,
+        "susceptible": 5.240307,
+        "exposed": 0.137478,
+        "infectious": 5.087423,
+        "recovered": 989.534792
+      },
+      {
+        "day": 88,
+        "susceptible": 5.226977,
+        "exposed": 0.123312,
+        "infectious": 4.606176,
+        "recovered": 990.043534
+      },
+      {
+        "day": 89,
+        "susceptible": 5.214939,
+        "exposed": 0.110688,
+        "infectious": 4.170221,
+        "recovered": 990.504152
+      },
+      {
+        "day": 90,
+        "susceptible": 5.204065,
+        "exposed": 0.099424,
+        "infectious": 3.775336,
+        "recovered": 990.921174
+      }
+    ],
+    "notice": "Research illustration only. Not an actual outbreak forecast, clinical advice or public-health decision."
+  }
+}

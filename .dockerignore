@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+**/.env
+**/.env.*
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.log
+data/
+epi_stable_env/
+frontend/node_modules/
+frontend/dist/
+node_modules/
+**/__pycache__/

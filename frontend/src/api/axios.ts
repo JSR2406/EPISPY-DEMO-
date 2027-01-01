@@ -1,19 +1,3 @@
-import axios from 'axios';
-
-const api = axios.create({
-    baseURL: 'http://localhost:8000/api',
-});
-
-// Add a request interceptor to attach the token
-api.interceptors.request.use(
-    (config) => {
-        const token = localStorage.getItem('access_token');
-        if (token) {
-            config.headers.Authorization = `Bearer ${token}`;
-        }
-        return config;
-    },
-    (error) => Promise.reject(error)
-);
-
-export default api;
+// Retired in reviewer mode; no credentials, localStorage or network requests.
+const disabled = async () => { throw new Error("Legacy clinical/operational API disabled in research reviewer mode"); };
+export default { get:disabled, post:disabled, put:disabled, patch:disabled, delete:disabled };
