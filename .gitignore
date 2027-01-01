@@ -72,3 +72,12 @@ frontend/.env
 frontend/.env.local
 frontend/.DS_Store
 frontend/coverage/
+
+# Runtime artifacts: never include local records or logs in source or images.
+epi_stable_env/
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+data/chroma_db/

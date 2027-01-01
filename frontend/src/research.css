@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#eef5f9; color:#14253a; line-height:1.6; }
+.research-page { padding:24px 16px 50px; }
+.research-wrap { max-width:1080px; margin:0 auto; }
+header h1 { font-size:clamp(28px,5vw,44px); line-height:1.2; margin:10px 0; }
+header p { color:#40566c; margin:0 0 20px; }
+.eyebrow { letter-spacing:.09em; font-size:13px; color:#075985; font-weight:700; }
+.card { background:white; border:1px solid #d7e2ea; border-radius:18px; margin-top:18px; padding:22px; box-shadow:0 3px 14px #10203008; }
+.card h2 { font-size:21px; margin:0 0 12px; }
+.notice { padding:18px; border-radius:12px; border:2px solid #e9b56b; background:#fff6e6; color:#713f12; }
+.notice p { margin:4px 0 0; }
+.form-grid,.metric-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+label { font-weight:600; display:flex; flex-direction:column; gap:6px; }
+select { font:inherit; padding:9px; border:1px solid #94a3b8; border-radius:8px; background:#fff; width:100%; }
+.provenance { display:grid; grid-template-columns:minmax(100px,180px) 1fr; column-gap:14px; }
+.provenance dt { font-weight:600; }
+.provenance dd { margin:0; overflow-wrap:anywhere; }
+.chart { width:100%; max-height:325px; background:#f8fafc; border-radius:12px; }
+.metric { display:flex; flex-direction:column; padding:12px; border:1px solid #cbd5e1; border-radius:10px; }
+.metric span { font-weight:700; }.metric strong { font-size:24px; }.metric small,.hint { color:#475569; font-size:13px; }
+.abstain { border-left:5px solid #d97706; }

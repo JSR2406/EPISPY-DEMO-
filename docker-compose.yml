@@ -1,0 +1,7 @@
+services:
+  reviewer-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    ports:
+      - "127.0.0.1:8000:8000"
